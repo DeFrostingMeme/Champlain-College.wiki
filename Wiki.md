@@ -7,7 +7,8 @@ Active Directory setup (partial deployment)
 
 
 Network Diagram: <br>
-<img width="2045" height="1211" alt="Screenshot 2026-04-06 205347" src="https://github.com/user-attachments/assets/12cb591a-8ec4-4558-a557-808cf7bc7a89" />
+<img width="847" height="493" alt="Tempp" src="https://github.com/user-attachments/assets/a00615a4-2d29-4f59-94d5-d8390778d910" />
+
 
 
 At this stage:
