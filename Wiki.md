@@ -6,7 +6,7 @@ Static IP configuration
 Active Directory setup (partial deployment)
 
 
-Network Diagram:
+Network Diagram: <br>
 ![alt](https://drive.google.com/file/d/1xpN-Usv7t0r-WhyXjo4qAJMhaf5H6tgh/view?usp=drive_link)
 
 
