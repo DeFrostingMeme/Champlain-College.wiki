@@ -5,6 +5,11 @@ This document outlines the initial setup of virtual machines (VMs) in the lab en
 Static IP configuration
 Active Directory setup (partial deployment)
 
+
+Network Diagram:
+![alt](https://drive.google.com/file/d/1xpN-Usv7t0r-WhyXjo4qAJMhaf5H6tgh/view?usp=drive_link)
+
+
 At this stage:
 
 All VMs have been assigned static IPv4 addresses
