@@ -1,5 +1,6 @@
 ### Milestones <br>
-[Milestone 1](https://github.com/users/DeFrostingMeme/projects/1)
+[Milestone project Progress](https://github.com/users/DeFrostingMeme/projects/1)
 
-[[Wiki]]
-
+### Milestone 2 <br>
+[[Milestone 1 Wiki]] <br>
+[[Milestone 2 Wiki]]
