@@ -35,6 +35,9 @@ Before Ansible could communicate with these systems, we manually downloaded and 
 
 
 ### Network Diagram
-<img width="1101" height="799" alt="image" src="https://github.com/user-attachments/assets/e45015aa-2a22-4a2a-9911-6e646804506d" />
+<img width="980" height="705" alt="image" src="https://github.com/user-attachments/assets/286140a7-f34c-4559-8f3c-a62eb7263121" />
+
+
+
 
 
