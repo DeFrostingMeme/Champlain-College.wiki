@@ -8,7 +8,7 @@ Reference Updated Network Diagram, different from Milestone 01 <br>
 All Team Members present on their GitHub repo portions referencing their features listed above <br>
 
 ### Redundant Linux DHCP:
-
+We set up two Ubuntu servers to act as DHCP servers so our network has redundancy. We installed and configured both the dhcpd.conf & isc-dhcp-server on both machines and gave them static IP addresses so they stay consistent on the network. We then set up the DHCP configuration file to define the IP range, gateway, and DNS settings for Windows 11 clients so they can automatically get network settings. The only troubleshooting I had to do was for a syntax error in the DNS configuration that stopped the service from starting. In the end, we worked toward a split-scope setup so both servers can hand out IP addresses without overlapping, making the network more reliable if one server goes down.
 
 
 ### Ansible Controller
@@ -35,5 +35,5 @@ Before Ansible could communicate with these systems, we manually downloaded and 
 
 
 ### Network Diagram
-
+<img width="1469" height="1067" alt="image" src="https://github.com/user-attachments/assets/235123fa-70e4-4b37-a37e-d19ae07e3dc8" />
 
