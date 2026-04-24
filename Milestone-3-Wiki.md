@@ -13,4 +13,3 @@ User profiles are stored centrally using DFS, allowing users to access their fil
 ### Group Policy Completed
 Group Policy has been updated and deployed across all devices. Permissions were configured so specific accounts can access certain systems while being restricted from others, improving security and control over the network.
 ### Docker service is deployed <br>
-### Final Documentation Complete <br>
