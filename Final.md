@@ -3,4 +3,5 @@
 
 ### Milestone 2 <br>
 [[Milestone 1 Wiki]] <br>
-[[Milestone 2 Wiki]]
+[[Milestone 2 Wiki]] <br>
+[[Milestone 3 Wiki]]
